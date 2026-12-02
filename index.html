@@ -1,0 +1,743 @@
+<!DOCTYPE html>
+<html lang="en-GB" class="scroll-smooth">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Rapid Flow Plumbing | 24/7 Emergency Plumbers Manchester</title>
+    <meta name="description" content="24/7 emergency plumbers in Greater Manchester. Fixed upfront prices, £0 call-out fee, Gas Safe certified engineers, and under 60-minute arrival.">
+
+    <!-- Inline SVG Favicon -->
+    <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='8' fill='%23ff7a1a'/%3E%3Cpath d='M17 4L7 18h8l-1 10 11-14h-8l1-10z' fill='white'/%3E%3C/svg%3E">
+
+    <!-- Open Graph / Social Link Preview -->
+    <meta property="og:type" content="website">
+    <meta property="og:title" content="Rapid Flow Plumbing | 24/7 Emergency Plumbers Manchester">
+    <meta property="og:description" content="Fixed upfront prices, £0 call-out fee, and rapid < 60 min emergency dispatch across Manchester.">
+    <meta property="og:image" content="copper-pipes.jpg">
+
+    <!-- Local Business SEO Schema -->
+    <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@type": "Plumber",
+      "name": "Rapid Flow Plumbing",
+      "telephone": "+44-7700-900123",
+      "email": "hello@rapidflowplumbing.co.uk",
+      "address": {
+        "@type": "PostalAddress",
+        "streetAddress": "14 Dale Street",
+        "addressLocality": "Manchester",
+        "postalCode": "M1 2HF",
+        "addressCountry": "GB"
+      },
+      "areaServed": "Greater Manchester",
+      "openingHours": "Mo-Su 00:00-23:59",
+      "priceRange": "££"
+    }
+    </script>
+
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+    <style>
+        body {
+            font-family: 'Inter', sans-serif;
+            background-color: #081021;
+            color: #f8fafc;
+            overflow-x: hidden;
+        }
+        .bg-grid {
+            background-image: radial-gradient(rgba(148, 163, 184, 0.12) 1px, transparent 1px);
+            background-size: 22px 22px;
+        }
+        .card-depth {
+            background: linear-gradient(145deg, rgba(22, 39, 74, 0.85), rgba(12, 23, 48, 0.95));
+            border: 1px solid rgba(255, 255, 255, 0.08);
+            box-shadow: 0 18px 38px -12px rgba(2, 6, 23, 0.8), inset 0 1px 0 0 rgba(255, 255, 255, 0.07);
+        }
+        .card-hover {
+            transition: transform 0.28s cubic-bezier(0.22, 1, 0.36, 1), border-color 0.28s ease, box-shadow 0.28s ease;
+        }
+        .card-hover:hover {
+            transform: translateY(-5px);
+            border-color: rgba(255, 122, 26, 0.45);
+            box-shadow: 0 22px 44px -12px rgba(255, 122, 26, 0.16), inset 0 1px 0 0 rgba(255, 255, 255, 0.14);
+        }
+        .pulsing-dot { animation: pulse 1.6s infinite; }
+        @keyframes pulse {
+            0%, 100% { opacity: 1; transform: scale(1); }
+            50% { opacity: 0.35; transform: scale(0.85); }
+        }
+        .reveal-item {
+            opacity: 0;
+            transform: translateY(22px);
+            transition: opacity 0.6s ease-out, transform 0.6s ease-out;
+        }
+        .reveal-item.visible {
+            opacity: 1;
+            transform: translateY(0);
+        }
+    </style>
+</head>
+<body class="bg-grid pb-20 md:pb-0">
+
+    <!-- Scroll Progress Bar -->
+    <div id="scroll-bar" class="fixed top-0 left-0 h-1 bg-gradient-to-r from-[#ff7a1a] to-[#fb923c] z-[60] transition-all duration-150" style="width: 0%"></div>
+
+    <!-- Emergency Banner -->
+    <div class="bg-gradient-to-r from-[#dc2626] via-[#e5383b] to-[#dc2626] text-white py-2 px-4 text-center text-xs sm:text-sm font-semibold tracking-wide">
+        <span class="inline-block w-2 h-2 bg-white rounded-full mr-2 pulsing-dot"></span>
+        Engineers on duty in Manchester right now: <span id="engineer-count" class="underline decoration-white/60">3</span> · Average arrival 42 mins
+    </div>
+
+    <!-- Sticky Navbar -->
+    <nav class="sticky top-0 z-50 bg-[#081021]/90 backdrop-blur-xl border-b border-white/10">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex justify-between h-20 items-center">
+                <a href="#" class="flex items-center gap-2.5">
+                    <span class="w-9 h-9 rounded-xl bg-gradient-to-br from-[#ff7a1a] to-[#ea580c] flex items-center justify-center shadow-lg shadow-[#ff7a1a]/25">
+                        <svg class="w-5 h-5 text-white" fill="none" stroke="currentColor" stroke-width="2.4" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M13 2L3 14h9l-1 8 10-12h-9l1-8z"/></svg>
+                    </span>
+                    <span class="text-xl sm:text-2xl font-extrabold tracking-tight">RAPID<span class="text-[#ff7a1a]">FLOW</span></span>
+                </a>
+
+                <div class="hidden md:flex space-x-7 font-medium text-sm text-slate-300">
+                    <a href="#services" class="hover:text-white transition">Services</a>
+                    <a href="#estimator" class="hover:text-white transition">Price Estimator</a>
+                    <a href="#compare" class="hover:text-white transition">Why Us</a>
+                    <a href="#area" class="hover:text-white transition">Areas</a>
+                    <a href="#reviews" class="hover:text-white transition">Reviews</a>
+                    <a href="#faq" class="hover:text-white transition">FAQ</a>
+                </div>
+
+                <div class="flex items-center gap-2.5">
+                    <a href="tel:07700900123" class="inline-flex items-center gap-2 bg-gradient-to-r from-[#ff7a1a] to-[#ea580c] hover:brightness-110 text-white px-4 sm:px-6 py-2.5 rounded-full font-bold transition text-xs sm:text-sm shadow-lg shadow-[#ff7a1a]/25">
+                        <svg class="w-4 h-4" fill="none" stroke="currentColor" stroke-width="2.2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M22 16.92v3a2 2 0 01-2.18 2 19.79 19.79 0 01-8.63-3.07 19.5 19.5 0 01-6-6 19.79 19.79 0 01-3.07-8.67A2 2 0 014.11 2h3a2 2 0 012 1.72c.127.96.361 1.903.7 2.81a2 2 0 01-.45 2.11L8.09 9.91a16 16 0 006 6l1.27-1.27a2 2 0 012.11-.45c.907.339 1.85.573 2.81.7A2 2 0 0122 16.92z"/></svg>
+                        <span class="hidden sm:inline">07700 900123</span>
+                        <span class="sm:hidden">Call 24/7</span>
+                    </a>
+                    <button id="mobile-btn" class="md:hidden p-2.5 rounded-xl border border-white/10 bg-white/5 text-white" aria-label="Menu">
+                        <svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M4 6h16M4 12h16M4 18h16"/></svg>
+                    </button>
+                </div>
+            </div>
+        </div>
+
+        <!-- Mobile Menu -->
+        <div id="mobile-menu" class="hidden md:hidden px-6 pb-6 pt-3 border-t border-white/10 bg-[#081021] flex-col space-y-3 text-sm font-semibold">
+            <a href="#services" class="mob-link block py-1.5 text-slate-200 hover:text-[#ff7a1a]">Services &amp; Pricing</a>
+            <a href="#estimator" class="mob-link block py-1.5 text-slate-200 hover:text-[#ff7a1a]">Instant Cost Estimator</a>
+            <a href="#compare" class="mob-link block py-1.5 text-slate-200 hover:text-[#ff7a1a]">Why Rapid Flow</a>
+            <a href="#area" class="mob-link block py-1.5 text-slate-200 hover:text-[#ff7a1a]">Coverage Areas</a>
+            <a href="#reviews" class="mob-link block py-1.5 text-slate-200 hover:text-[#ff7a1a]">Customer Reviews</a>
+            <a href="#faq" class="mob-link block py-1.5 text-slate-200 hover:text-[#ff7a1a]">FAQ</a>
+            <a href="#contact" class="mob-link block py-1.5 text-[#ff7a1a]">Request Callback →</a>
+        </div>
+    </nav>
+
+    <!-- Hero -->
+    <header class="py-12 md:py-20 max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 grid lg:grid-cols-12 gap-10 lg:gap-12 items-center">
+        <div class="lg:col-span-7 space-y-6">
+            <div class="inline-flex items-center gap-2 px-3.5 py-1.5 rounded-full bg-white/5 border border-white/10 text-xs sm:text-sm font-medium text-slate-300">
+                <span class="w-2 h-2 rounded-full bg-emerald-400"></span>
+                Gas Safe Registered (#584920) · £0 Call-Out Fee
+            </div>
+            <h1 class="text-4xl sm:text-5xl lg:text-6xl font-extrabold tracking-tight leading-[1.1]">
+                Leaking pipe at midnight? We're already on our way.
+            </h1>
+            <p class="text-base sm:text-xl text-slate-300 max-w-2xl leading-relaxed">
+                Upfront fixed prices, certified local engineers, and 24/7 rapid emergency dispatch across Greater Manchester.
+            </p>
+            <div class="flex flex-col sm:flex-row gap-3.5 pt-1">
+                <a href="tel:07700900123" class="inline-flex items-center justify-center gap-2.5 bg-gradient-to-r from-[#ff7a1a] to-[#ea580c] hover:brightness-110 text-white px-8 py-4 rounded-full font-bold text-base sm:text-lg text-center transition shadow-xl shadow-[#ff7a1a]/25">
+                    <svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="2.2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M22 16.92v3a2 2 0 01-2.18 2 19.79 19.79 0 01-8.63-3.07 19.5 19.5 0 01-6-6 19.79 19.79 0 01-3.07-8.67A2 2 0 014.11 2h3a2 2 0 012 1.72c.127.96.361 1.903.7 2.81a2 2 0 01-.45 2.11L8.09 9.91a16 16 0 006 6l1.27-1.27a2 2 0 012.11-.45c.907.339 1.85.573 2.81.7A2 2 0 0122 16.92z"/></svg>
+                    Call 24/7 Now
+                </a>
+                <a href="https://wa.me/447700900123?text=Hi%20Rapid%20Flow%2C%20I%20have%20a%20plumbing%20issue%20in%20Manchester%20and%20would%20like%20to%20send%20a%20photo%20for%20a%20fixed%20quote." target="_blank" rel="noopener" class="inline-flex items-center justify-center gap-2.5 card-depth hover:border-emerald-400/50 text-white px-7 py-4 rounded-full font-bold text-base sm:text-lg text-center transition">
+                    <span class="w-2.5 h-2.5 rounded-full bg-emerald-400"></span>
+                    Send Photo on WhatsApp
+                </a>
+            </div>
+            <div class="flex flex-wrap items-center gap-x-6 gap-y-2 text-slate-400 text-xs sm:text-sm pt-1">
+                <span class="flex items-center gap-1.5">
+                    <svg class="w-4 h-4 text-[#ff7a1a]" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><circle cx="12" cy="12" r="10"/><path d="M12 6v6l4 2"/></svg>
+                    Last job completed: <strong class="text-white"><span id="last-job-timer">12</span> mins ago</strong>
+                </span>
+                <span class="flex items-center gap-1.5">
+                    <svg class="w-4 h-4 text-emerald-400" fill="none" stroke="currentColor" stroke-width="2.2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M5 13l4 4L19 7"/></svg>
+                    12-month warranty included
+                </span>
+            </div>
+        </div>
+
+        <div class="lg:col-span-5">
+            <div class="relative rounded-3xl overflow-hidden card-depth p-2">
+                <div class="relative rounded-2xl overflow-hidden">
+                    <img src="copper-pipes.jpg" alt="Copper pipe installation" class="w-full h-[330px] sm:h-[430px] object-cover">
+                    <div class="absolute inset-0 bg-gradient-to-t from-[#081021]/90 via-transparent to-transparent"></div>
+                    <div class="absolute bottom-4 left-4 right-4 bg-[#081021]/90 backdrop-blur-md p-4 rounded-2xl border border-white/10 flex items-center justify-between">
+                        <div>
+                            <p class="text-[11px] text-slate-400 uppercase tracking-wider font-semibold">Emergency Dispatch</p>
+                            <p class="font-bold text-white text-sm sm:text-base">Manchester &amp; Suburbs</p>
+                        </div>
+                        <span class="bg-emerald-500/20 border border-emerald-500/30 text-emerald-300 text-xs font-bold px-3 py-1 rounded-full">Active 24/7</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </header>
+
+    <!-- Trust & Accreditations Strip -->
+    <section class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 my-4 reveal-item">
+        <div class="card-depth rounded-3xl py-8 px-6 grid grid-cols-2 md:grid-cols-4 gap-6 text-center tabular-nums">
+            <div>
+                <div class="text-2xl sm:text-4xl font-extrabold text-[#ff7a1a]">&lt; 60 min</div>
+                <div class="text-slate-400 text-xs sm:text-sm mt-1">Average response</div>
+            </div>
+            <div>
+                <div class="text-2xl sm:text-4xl font-extrabold text-[#ff7a1a]">4.9 / 5 ★</div>
+                <div class="text-slate-400 text-xs sm:text-sm mt-1">340+ Google reviews</div>
+            </div>
+            <div>
+                <div class="text-2xl sm:text-4xl font-extrabold text-[#ff7a1a]">£5M</div>
+                <div class="text-slate-400 text-xs sm:text-sm mt-1">Public liability insured</div>
+            </div>
+            <div>
+                <div class="text-2xl sm:text-4xl font-extrabold text-[#ff7a1a]">12 Mo</div>
+                <div class="text-slate-400 text-xs sm:text-sm mt-1">Parts &amp; labour guarantee</div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Interactive Cost Estimator -->
+    <section id="estimator" class="py-14 sm:py-16 max-w-3xl mx-auto px-4 reveal-item">
+        <div class="card-depth p-6 sm:p-9 rounded-3xl space-y-6">
+            <div>
+                <span class="text-[#ff7a1a] font-bold text-xs uppercase tracking-wider">Transparent Pricing</span>
+                <h2 class="text-2xl sm:text-3xl font-bold mt-1">Emergency cost estimator</h2>
+                <p class="text-slate-400 text-sm mt-1">Select your issue and urgency to see our upfront fixed-price guide.</p>
+            </div>
+
+            <div class="grid sm:grid-cols-2 gap-4">
+                <div>
+                    <label class="block text-xs font-semibold text-slate-400 uppercase tracking-wider mb-2">1. Plumbing Issue</label>
+                    <select id="issue-select" class="w-full p-4 rounded-xl bg-[#081021] border border-white/15 text-white text-sm sm:text-base focus:outline-none focus:border-[#ff7a1a]">
+                        <option value="">Choose an issue...</option>
+                        <option value="Burst pipe">Burst pipe</option>
+                        <option value="Blocked drain">Blocked drain or toilet</option>
+                        <option value="Boiler breakdown">Boiler breakdown</option>
+                        <option value="Leak under sink">Leak under sink</option>
+                        <option value="Tap / valve replacement">Tap or valve replacement</option>
+                    </select>
+                </div>
+                <div>
+                    <label class="block text-xs font-semibold text-slate-400 uppercase tracking-wider mb-2">2. Response Speed</label>
+                    <select id="urgency-select" class="w-full p-4 rounded-xl bg-[#081021] border border-white/15 text-white text-sm sm:text-base focus:outline-none focus:border-[#ff7a1a]">
+                        <option value="standard">Same-day slot (08:00–18:00)</option>
+                        <option value="emergency">Urgent &lt; 60 min / Out of hours</option>
+                    </select>
+                </div>
+            </div>
+
+            <div id="price-box" class="hidden p-5 rounded-2xl bg-[#081021] border border-[#ff7a1a]/40 flex flex-col sm:flex-row sm:items-center justify-between gap-4">
+                <div>
+                    <p class="text-xs text-slate-400 uppercase tracking-wider">Estimated fixed job total</p>
+                    <p id="price-result" class="text-2xl sm:text-3xl font-extrabold text-[#ff7a1a] mt-0.5 tabular-nums"></p>
+                </div>
+                <button type="button" id="lock-estimate-btn" class="bg-[#ff7a1a] hover:bg-[#e66c16] text-white px-5 py-3 rounded-full font-bold text-sm transition shrink-0">
+                    Lock in estimate →
+                </button>
+            </div>
+
+            <p class="text-xs text-slate-400 italic">£0 call-out fee. Final fixed price confirmed on site before any work begins.</p>
+        </div>
+    </section>
+
+    <!-- Services -->
+    <section id="services" class="py-14 sm:py-16 max-w-7xl mx-auto px-4">
+        <div class="relative rounded-3xl overflow-hidden mb-10 card-depth reveal-item">
+            <img src="sink-repair.jpg" alt="Plumber repairing sink pipe" class="w-full h-56 sm:h-72 object-cover">
+            <div class="absolute inset-0 bg-gradient-to-t from-[#081021] via-[#081021]/45 to-transparent flex items-end p-6 sm:p-10">
+                <div>
+                    <span class="inline-block bg-[#ff7a1a] text-white font-bold text-xs uppercase tracking-wider px-3 py-1 rounded-full mb-2">No hidden call-out fees</span>
+                    <h2 class="text-3xl sm:text-4xl font-extrabold">Our Services</h2>
+                </div>
+            </div>
+        </div>
+
+        <div class="grid sm:grid-cols-2 lg:grid-cols-3 gap-6">
+            <div class="card-depth card-hover p-6 sm:p-7 rounded-3xl flex flex-col justify-between reveal-item">
+                <div>
+                    <div class="flex justify-between items-start mb-4">
+                        <span class="w-11 h-11 rounded-2xl bg-[#e5383b]/15 text-[#e5383b] flex items-center justify-center">
+                            <svg class="w-6 h-6" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M12 9v2m0 4h.01M10.29 3.86L1.82 18a2 2 0 001.71 3h16.94a2 2 0 001.71-3L13.71 3.86a2 2 0 00-3.42 0z"/></svg>
+                        </span>
+                        <span class="text-xs font-bold bg-white/5 border border-white/10 px-3 py-1 rounded-full text-slate-300">From £95</span>
+                    </div>
+                    <h3 class="text-xl font-bold mb-2">Emergency repairs</h3>
+                    <p class="text-slate-300 text-sm leading-relaxed">Immediate 24/7 dispatch for burst pipes, severe leaks, and overflowing tanks.</p>
+                </div>
+                <a href="#contact" data-service="Emergency repairs" class="book-service-link inline-block mt-5 text-sm font-bold text-[#ff7a1a] hover:underline">Book rapid dispatch →</a>
+            </div>
+
+            <div class="card-depth card-hover p-6 sm:p-7 rounded-3xl flex flex-col justify-between reveal-item">
+                <div>
+                    <div class="flex justify-between items-start mb-4">
+                        <span class="w-11 h-11 rounded-2xl bg-[#ff7a1a]/15 text-[#ff7a1a] flex items-center justify-center">
+                            <svg class="w-6 h-6" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M12 2.69l5.66 5.66a8 8 0 11-11.31 0z"/></svg>
+                        </span>
+                        <span class="text-xs font-bold bg-white/5 border border-white/10 px-3 py-1 rounded-full text-slate-300">From £80</span>
+                    </div>
+                    <h3 class="text-xl font-bold mb-2">Leak detection</h3>
+                    <p class="text-slate-300 text-sm leading-relaxed">Non-invasive thermal and acoustic diagnostics to pinpoint hidden pipe leaks.</p>
+                </div>
+                <a href="#contact" data-service="Leak detection" class="book-service-link inline-block mt-5 text-sm font-bold text-[#ff7a1a] hover:underline">Book leak check →</a>
+            </div>
+
+            <div class="card-depth card-hover p-6 sm:p-7 rounded-3xl flex flex-col justify-between reveal-item">
+                <div>
+                    <div class="flex justify-between items-start mb-4">
+                        <span class="w-11 h-11 rounded-2xl bg-[#ff7a1a]/15 text-[#ff7a1a] flex items-center justify-center">
+                            <svg class="w-6 h-6" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M14 14.76V3.5a2.5 2.5 0 00-5 0v11.26a4.5 4.5 0 105 0z"/></svg>
+                        </span>
+                        <span class="text-xs font-bold bg-white/5 border border-white/10 px-3 py-1 rounded-full text-slate-300">From £110</span>
+                    </div>
+                    <h3 class="text-xl font-bold mb-2">Boiler repair</h3>
+                    <p class="text-slate-300 text-sm leading-relaxed">Gas Safe registered servicing, pressure fixes, and emergency heating repairs.</p>
+                </div>
+                <a href="#contact" data-service="Boiler repair" class="book-service-link inline-block mt-5 text-sm font-bold text-[#ff7a1a] hover:underline">Book heating engineer →</a>
+            </div>
+
+            <div class="card-depth card-hover p-6 sm:p-7 rounded-3xl flex flex-col justify-between reveal-item">
+                <div>
+                    <div class="flex justify-between items-start mb-4">
+                        <span class="w-11 h-11 rounded-2xl bg-[#ff7a1a]/15 text-[#ff7a1a] flex items-center justify-center">
+                            <svg class="w-6 h-6" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M14.7 6.3a1 1 0 000 1.4l1.6 1.6a1 1 0 001.4 0l3.77-3.77a6 6 0 01-7.94 7.94l-6.91 6.91a2.12 2.12 0 01-3-3l6.91-6.91a6 6 0 017.94-7.94l-3.76 3.76z"/></svg>
+                        </span>
+                        <span class="text-xs font-bold bg-white/5 border border-white/10 px-3 py-1 rounded-full text-slate-300">From £90</span>
+                    </div>
+                    <h3 class="text-xl font-bold mb-2">Drain unblocking</h3>
+                    <p class="text-slate-300 text-sm leading-relaxed">High-pressure water jetting and CCTV drain surveys for blocked sinks and toilets.</p>
+                </div>
+                <a href="#contact" data-service="Drain unblocking" class="book-service-link inline-block mt-5 text-sm font-bold text-[#ff7a1a] hover:underline">Clear blockage fast →</a>
+            </div>
+
+            <div class="card-depth card-hover p-6 sm:p-7 rounded-3xl sm:col-span-2 grid sm:grid-cols-2 gap-6 items-center reveal-item">
+                <img src="bathroom.jpg" alt="Modern bathroom installation" class="w-full h-48 object-cover rounded-2xl border border-white/10">
+                <div>
+                    <span class="text-xs font-bold uppercase tracking-wider text-[#ff7a1a]">Free Home Survey</span>
+                    <h3 class="text-xl font-bold mt-1 mb-2">Bathroom installation</h3>
+                    <p class="text-slate-300 text-sm leading-relaxed">Complete modern bathroom fitting, wet rooms, showers, and pipework upgrades with a 12-month workmanship guarantee.</p>
+                    <a href="#contact" data-service="Bathroom installation" class="book-service-link inline-block mt-4 text-sm font-bold text-[#ff7a1a] hover:underline">Request free quote →</a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- How It Works -->
+    <section id="how-it-works" class="py-14 max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 reveal-item">
+        <div class="text-center max-w-2xl mx-auto mb-10">
+            <span class="text-[#ff7a1a] font-bold text-xs uppercase tracking-widest">Simple &amp; Stress-Free</span>
+            <h2 class="text-3xl sm:text-4xl font-extrabold mt-1">How our 24/7 dispatch works</h2>
+        </div>
+        <div class="grid md:grid-cols-3 gap-6">
+            <div class="card-depth p-6 rounded-3xl">
+                <span class="inline-block w-9 h-9 rounded-full bg-[#ff7a1a] text-white font-extrabold text-sm leading-9 text-center mb-4">1</span>
+                <h3 class="text-lg font-bold mb-1.5">Call or WhatsApp a photo</h3>
+                <p class="text-slate-400 text-sm">Speak directly to a Manchester duty engineer—never an automated call centre.</p>
+            </div>
+            <div class="card-depth p-6 rounded-3xl">
+                <span class="inline-block w-9 h-9 rounded-full bg-[#ff7a1a] text-white font-extrabold text-sm leading-9 text-center mb-4">2</span>
+                <h3 class="text-lg font-bold mb-1.5">Approve upfront fixed price</h3>
+                <p class="text-slate-400 text-sm">We inspect the problem on arrival and confirm a clear, written price before starting.</p>
+            </div>
+            <div class="card-depth p-6 rounded-3xl">
+                <span class="inline-block w-9 h-9 rounded-full bg-[#ff7a1a] text-white font-extrabold text-sm leading-9 text-center mb-4">3</span>
+                <h3 class="text-lg font-bold mb-1.5">Fixed fast &amp; guaranteed</h3>
+                <p class="text-slate-400 text-sm">92% of emergencies are resolved on the first visit using parts stocked in our vans.</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Why Choose Us + Comparison Table -->
+    <section id="compare" class="py-14 sm:py-16 max-w-7xl mx-auto px-4 space-y-14 reveal-item">
+        <div class="grid md:grid-cols-2 gap-10 sm:gap-12 items-center">
+            <div class="card-depth p-2 rounded-3xl">
+                <img src="boiler-engineer.jpg" alt="Certified heating engineer inspecting copper pipework" class="w-full h-72 sm:h-88 object-cover rounded-2xl">
+            </div>
+            <div class="space-y-6">
+                <span class="text-[#ff7a1a] font-bold text-xs uppercase tracking-widest">Why Manchester Trusts Us</span>
+                <h2 class="text-3xl sm:text-4xl font-bold">Why choose Rapid Flow</h2>
+                <div class="space-y-4">
+                    <div class="card-depth p-4 sm:p-5 rounded-2xl flex gap-4 items-start">
+                        <span class="bg-[#ff7a1a]/20 text-[#ff7a1a] font-bold px-3 py-1 rounded-full text-sm shrink-0">01</span>
+                        <div>
+                            <h4 class="font-bold text-lg">Upfront fixed prices</h4>
+                            <p class="text-slate-400 text-sm">Clear quote before we pick up a wrench—never charged by the hour.</p>
+                        </div>
+                    </div>
+                    <div class="card-depth p-4 sm:p-5 rounded-2xl flex gap-4 items-start">
+                        <span class="bg-[#ff7a1a]/20 text-[#ff7a1a] font-bold px-3 py-1 rounded-full text-sm shrink-0">02</span>
+                        <div>
+                            <h4 class="font-bold text-lg">Gas Safe &amp; CIPHE certified</h4>
+                            <p class="text-slate-400 text-sm">Fully insured local engineers carrying common parts in every van.</p>
+                        </div>
+                    </div>
+                    <div class="card-depth p-4 sm:p-5 rounded-2xl flex gap-4 items-start">
+                        <span class="bg-[#ff7a1a]/20 text-[#ff7a1a] font-bold px-3 py-1 rounded-full text-sm shrink-0">03</span>
+                        <div>
+                            <h4 class="font-bold text-lg">12-month guarantee</h4>
+                            <p class="text-slate-400 text-sm">All parts and labour backed by a full one-year written warranty.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- Comparison Table -->
+        <div class="max-w-4xl mx-auto">
+            <div class="text-center mb-8">
+                <h3 class="text-2xl sm:text-3xl font-bold">Rapid Flow vs. Typical Plumbers</h3>
+                <p class="text-slate-400 text-sm mt-1">See why Manchester homeowners switch to fixed-price emergency care.</p>
+            </div>
+            <div class="card-depth rounded-3xl overflow-hidden">
+                <div class="overflow-x-auto">
+                    <table class="w-full text-left border-collapse text-sm sm:text-base">
+                        <thead>
+                            <tr class="border-b border-white/10 bg-[#081021]/60">
+                                <th class="p-4 sm:p-5 font-semibold text-slate-300">Feature</th>
+                                <th class="p-4 sm:p-5 font-extrabold text-[#ff7a1a]">Rapid Flow Plumbing</th>
+                                <th class="p-4 sm:p-5 font-semibold text-slate-400">Typical Plumbers</th>
+                            </tr>
+                        </thead>
+                        <tbody class="divide-y divide-white/10">
+                            <tr>
+                                <td class="p-4 sm:p-5 font-medium text-slate-200">Call-out fee</td>
+                                <td class="p-4 sm:p-5 font-bold text-emerald-400">✓ £0 Call-out charge</td>
+                                <td class="p-4 sm:p-5 text-slate-400">£65 – £120 just to arrive</td>
+                            </tr>
+                            <tr>
+                                <td class="p-4 sm:p-5 font-medium text-slate-200">Pricing structure</td>
+                                <td class="p-4 sm:p-5 font-bold text-emerald-400">✓ Fixed upfront job price</td>
+                                <td class="p-4 sm:p-5 text-slate-400">Open-ended hourly rate</td>
+                            </tr>
+                            <tr>
+                                <td class="p-4 sm:p-5 font-medium text-slate-200">Emergency arrival</td>
+                                <td class="p-4 sm:p-5 font-bold text-emerald-400">✓ Under 60 minutes (24/7)</td>
+                                <td class="p-4 sm:p-5 text-slate-400">Next-day or 4-hour window</td>
+                            </tr>
+                            <tr>
+                                <td class="p-4 sm:p-5 font-medium text-slate-200">Workmanship warranty</td>
+                                <td class="p-4 sm:p-5 font-bold text-emerald-400">✓ 12-month written guarantee</td>
+                                <td class="p-4 sm:p-5 text-slate-400">30 days or verbal only</td>
+                            </tr>
+                        </tbody>
+                    </table>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Service Area -->
+    <section id="area" class="py-14 sm:py-16 bg-[#0d1a36] border-y border-white/10 reveal-item">
+        <div class="max-w-7xl mx-auto px-4 grid md:grid-cols-2 gap-10 sm:gap-12 items-center">
+            <div>
+                <span class="text-[#ff7a1a] font-bold text-xs uppercase tracking-widest">Live Dispatch Map</span>
+                <h2 class="text-3xl sm:text-4xl font-bold mt-1 mb-3">Service Area</h2>
+                <p class="text-slate-300 text-sm mb-5">Enter your Manchester postcode or tap a quick area below to check response time.</p>
+                <div class="flex flex-col sm:flex-row gap-3">
+                    <input type="text" id="postcode" placeholder="M14 5AB" class="flex-1 p-4 rounded-xl bg-[#081021] border border-white/15 text-white focus:outline-none focus:border-[#ff7a1a]">
+                    <button id="check-btn" class="bg-[#ff7a1a] hover:bg-[#e66c16] px-8 py-4 rounded-full font-bold transition">Check Coverage</button>
+                </div>
+                <div class="flex flex-wrap gap-2 mt-3">
+                    <button type="button" data-zip="M1 2HF" class="zip-pill text-xs bg-white/5 hover:bg-white/15 border border-white/10 px-3 py-1.5 rounded-full text-slate-300 transition">M1 City Centre</button>
+                    <button type="button" data-zip="M14 5AB" class="zip-pill text-xs bg-white/5 hover:bg-white/15 border border-white/10 px-3 py-1.5 rounded-full text-slate-300 transition">M14 Didsbury</button>
+                    <button type="button" data-zip="M21 9AN" class="zip-pill text-xs bg-white/5 hover:bg-white/15 border border-white/10 px-3 py-1.5 rounded-full text-slate-300 transition">M21 Chorlton</button>
+                    <button type="button" data-zip="M50 3AZ" class="zip-pill text-xs bg-white/5 hover:bg-white/15 border border-white/10 px-3 py-1.5 rounded-full text-slate-300 transition">M50 Salford</button>
+                </div>
+                <div id="coverage-result" class="mt-4 font-bold text-sm"></div>
+            </div>
+            <div class="bg-[#081021] p-4 rounded-3xl card-depth">
+                <svg viewBox="0 0 400 240" class="w-full rounded-2xl">
+                    <rect width="400" height="240" fill="#081021"/>
+                    <circle cx="200" cy="120" r="95" fill="#132447" stroke="#ff7a1a" stroke-width="1.5" stroke-dasharray="6 4"/>
+                    <circle cx="200" cy="120" r="55" fill="#182d57" stroke="#2c4880" stroke-width="1"/>
+                    <path d="M40 165 Q140 135 200 120 T360 75" stroke="#2c4880" stroke-width="4" fill="none"/>
+                    <path d="M160 20 L215 220" stroke="#2c4880" stroke-width="3" fill="none"/>
+                    <text x="115" y="75" fill="#94a3b8" font-size="11" font-weight="600">Salford</text>
+                    <text x="245" y="70" fill="#94a3b8" font-size="11" font-weight="600">Ancoats</text>
+                    <text x="120" y="185" fill="#94a3b8" font-size="11" font-weight="600">Didsbury</text>
+                    <text x="245" y="180" fill="#94a3b8" font-size="11" font-weight="600">Stockport</text>
+                    <circle cx="200" cy="120" r="10" fill="#ff7a1a"/>
+                    <circle cx="200" cy="120" r="4" fill="#ffffff"/>
+                    <text x="215" y="124" fill="#ffffff" font-size="12" font-weight="700">Manchester M1</text>
+                </svg>
+            </div>
+        </div>
+    </section>
+
+    <!-- Reviews -->
+    <section id="reviews" class="py-14 sm:py-16 max-w-4xl mx-auto px-4 reveal-item">
+        <h2 class="text-3xl sm:text-4xl font-bold mb-10 text-center">Customer Reviews</h2>
+        <div id="review-card" class="card-depth p-7 sm:p-10 rounded-3xl text-center">
+            <div class="text-[#ff7a1a] text-lg mb-4">★★★★★</div>
+            <p id="review-text" class="text-lg sm:text-xl text-slate-100 leading-relaxed">"Came out at 2am for a burst pipe under our kitchen sink and had it sorted in under an hour. Worth every penny."</p>
+            <p id="review-author" class="font-bold text-[#ff7a1a] mt-5">— Sarah K., Didsbury</p>
+            <div id="review-dots" class="flex justify-center gap-2 mt-5">
+                <button type="button" data-dot="0" aria-label="Review 1" class="w-2.5 h-2.5 rounded-full bg-[#ff7a1a] transition"></button>
+                <button type="button" data-dot="1" aria-label="Review 2" class="w-2.5 h-2.5 rounded-full bg-white/20 transition"></button>
+                <button type="button" data-dot="2" aria-label="Review 3" class="w-2.5 h-2.5 rounded-full bg-white/20 transition"></button>
+            </div>
+            <div class="flex justify-center gap-3 mt-5">
+                <button id="prev-review" class="px-5 py-2 rounded-full bg-[#081021] hover:bg-white/10 border border-white/10 text-sm font-semibold transition">← Prev</button>
+                <button id="next-review" class="px-5 py-2 rounded-full bg-[#081021] hover:bg-white/10 border border-white/10 text-sm font-semibold transition">Next →</button>
+            </div>
+        </div>
+    </section>
+
+    <!-- FAQ -->
+    <section id="faq" class="py-14 sm:py-16 max-w-3xl mx-auto px-4 reveal-item">
+        <h2 class="text-3xl sm:text-4xl font-bold mb-8">Frequently Asked Questions</h2>
+        <div class="space-y-3" id="faq-list">
+            <div class="card-depth rounded-2xl overflow-hidden">
+                <button class="faq-btn w-full p-5 text-left font-bold flex justify-between items-center text-sm sm:text-base">
+                    <span>Do you charge call-out fees?</span><span class="text-[#ff7a1a] text-xl">+</span>
+                </button>
+                <div class="faq-answer hidden px-5 pb-5 text-slate-300 text-sm">No. We operate on transparent fixed job pricing—you only pay for the repair work you approve on site.</div>
+            </div>
+            <div class="card-depth rounded-2xl overflow-hidden">
+                <button class="faq-btn w-full p-5 text-left font-bold flex justify-between items-center text-sm sm:text-base">
+                    <span>How quickly can an engineer arrive?</span><span class="text-[#ff7a1a] text-xl">+</span>
+                </button>
+                <div class="faq-answer hidden px-5 pb-5 text-slate-300 text-sm">For emergencies within Greater Manchester, our average arrival time is 35 to 60 minutes, day or night.</div>
+            </div>
+            <div class="card-depth rounded-2xl overflow-hidden">
+                <button class="faq-btn w-full p-5 text-left font-bold flex justify-between items-center text-sm sm:text-base">
+                    <span>Are your engineers Gas Safe certified?</span><span class="text-[#ff7a1a] text-xl">+</span>
+                </button>
+                <div class="faq-answer hidden px-5 pb-5 text-slate-300 text-sm">Yes, all heating and boiler engineers are Gas Safe registered and carry official ID badges on arrival.</div>
+            </div>
+            <div class="card-depth rounded-2xl overflow-hidden">
+                <button class="faq-btn w-full p-5 text-left font-bold flex justify-between items-center text-sm sm:text-base">
+                    <span>Do you guarantee your work?</span><span class="text-[#ff7a1a] text-xl">+</span>
+                </button>
+                <div class="faq-answer hidden px-5 pb-5 text-slate-300 text-sm">Every repair and installation includes a 12-month warranty covering both parts and workmanship.</div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Form -->
+    <section id="contact" class="py-14 sm:py-16 max-w-3xl mx-auto px-4 reveal-item">
+        <div class="card-depth p-6 sm:p-9 rounded-3xl">
+            <span class="text-[#ff7a1a] font-bold text-xs uppercase tracking-wider">Priority Dispatch</span>
+            <h2 class="text-2xl sm:text-3xl font-bold mt-1 mb-2">Request a fast callback</h2>
+            <p class="text-slate-400 text-sm mb-6">Leave your details and our on-call engineer will ring you within 15 minutes.</p>
+            <form id="contact-form" class="space-y-4">
+                <div class="grid sm:grid-cols-2 gap-4">
+                    <input type="text" placeholder="Your name" class="w-full p-4 rounded-xl bg-[#081021] border border-white/15 text-white focus:outline-none focus:border-[#ff7a1a]" required>
+                    <input type="tel" id="phone" placeholder="UK Phone (e.g. 07700 900123)" class="w-full p-4 rounded-xl bg-[#081021] border border-white/15 text-white focus:outline-none focus:border-[#ff7a1a]" required minlength="10">
+                </div>
+                <div class="grid sm:grid-cols-2 gap-4">
+                    <input type="text" id="callback-issue" placeholder="Issue or estimate (optional)" class="w-full p-4 rounded-xl bg-[#081021] border border-white/15 text-white focus:outline-none focus:border-[#ff7a1a]">
+                    <select class="w-full p-4 rounded-xl bg-[#081021] border border-white/15 text-white focus:outline-none focus:border-[#ff7a1a]">
+                        <option>Call me ASAP (within 15 mins)</option>
+                        <option>Today — Afternoon</option>
+                        <option>Tomorrow — Morning</option>
+                    </select>
+                </div>
+                <button type="submit" class="bg-gradient-to-r from-[#ff7a1a] to-[#ea580c] hover:brightness-110 w-full p-4 rounded-full font-bold transition shadow-lg shadow-[#ff7a1a]/25">Request callback</button>
+            </form>
+            <div id="callback-result" class="hidden mt-4 p-4 rounded-2xl bg-emerald-500/15 border border-emerald-500/30 text-emerald-300 font-semibold text-sm text-center"></div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="py-12 bg-[#050b17] text-center border-t border-white/10 px-4">
+        <p class="text-xs sm:text-sm text-slate-300">14 Dale Street, Manchester M1 2HF · 07700 900123 · hello@rapidflowplumbing.co.uk</p>
+        <p class="text-slate-500 text-xs mt-3">© 2026 Rapid Flow Plumbing. Registered in England &amp; Wales.</p>
+    </footer>
+
+    <!-- Floating WhatsApp Button (Desktop) -->
+    <a href="https://wa.me/447700900123?text=Hi%20Rapid%20Flow%2C%20I%20have%20a%20plumbing%20issue%20in%20Manchester%20and%20would%20like%20to%20send%20a%20photo%20for%20a%20fixed%20quote." target="_blank" rel="noopener" aria-label="Chat on WhatsApp" class="hidden md:inline-flex items-center gap-2.5 fixed bottom-6 right-6 z-50 bg-[#16a34a] hover:bg-[#15803d] text-white px-5 py-3.5 rounded-full font-bold text-sm shadow-2xl shadow-emerald-950/80 transition hover:-translate-y-0.5">
+        <svg class="w-5 h-5 fill-current" viewBox="0 0 24 24"><path d="M12.031 6.172c-3.181 0-5.767 2.586-5.768 5.766-.001 1.298.38 2.27 1.019 3.287l-.582 2.128 2.182-.573c.978.58 1.911.928 3.145.929 3.178 0 5.767-2.587 5.768-5.766.001-3.187-2.575-5.77-5.764-5.771zm3.392 8.244c-.144.405-.837.774-1.17.824-.299.045-.677.063-1.092-.069-.252-.08-.575-.187-.988-.365-1.739-.751-2.874-2.502-2.961-2.617-.087-.116-.708-.94-.708-1.793s.448-1.273.607-1.446c.159-.173.346-.217.462-.217l.332.006c.106.005.249-.04.39.298.144.347.491 1.2.534 1.287.043.087.072.188.014.304-.058.116-.087.188-.173.289l-.26.304c-.087.086-.177.18-.076.354.101.174.449.741.964 1.201.662.591 1.221.774 1.394.86s.274.072.376-.043c.101-.116.433-.506.549-.68.116-.173.231-.145.39-.087s1.011.477 1.184.564.289.13.332.202c.045.072.045.419-.1.824z"/></svg>
+        WhatsApp Photo Quote
+    </a>
+
+    <!-- Mobile Sticky Bottom Bar -->
+    <div class="md:hidden fixed bottom-0 left-0 right-0 z-50 p-3 bg-[#081021]/95 backdrop-blur-xl border-t border-white/10 flex gap-2">
+        <a href="tel:07700900123" class="flex-1 bg-gradient-to-r from-[#ff7a1a] to-[#ea580c] text-white py-3 rounded-full font-bold text-xs text-center shadow-lg shadow-[#ff7a1a]/25">
+            Call 24/7
+        </a>
+        <a href="https://wa.me/447700900123?text=Hi%20Rapid%20Flow%2C%20I%20have%20a%20plumbing%20issue%20in%20Manchester%20and%20would%20like%20to%20send%20a%20photo%20for%20a%20fixed%20quote." target="_blank" rel="noopener" class="flex-1 bg-[#16a34a] text-white py-3 rounded-full font-bold text-xs text-center">
+            WhatsApp
+        </a>
+        <a href="#contact" class="px-4 py-3 rounded-full bg-white/10 text-white font-semibold text-xs text-center">
+            Callback
+        </a>
+    </div>
+
+    <script>
+        // Scroll progress bar
+        window.addEventListener('scroll', () => {
+            const h = document.documentElement;
+            const pct = (h.scrollTop / (h.scrollHeight - h.clientHeight)) * 100;
+            document.getElementById('scroll-bar').style.width = pct + '%';
+        });
+
+        // Mobile Menu
+        const mobileBtn = document.getElementById('mobile-btn');
+        const mobileMenu = document.getElementById('mobile-menu');
+        mobileBtn.addEventListener('click', () => {
+            mobileMenu.classList.toggle('hidden');
+            mobileMenu.classList.toggle('flex');
+        });
+        document.querySelectorAll('.mob-link').forEach(link => {
+            link.addEventListener('click', () => {
+                mobileMenu.classList.add('hidden');
+                mobileMenu.classList.remove('flex');
+            });
+        });
+
+        // Live counters
+        setInterval(() => {
+            document.getElementById('engineer-count').innerText = Math.floor(Math.random() * 4) + 2;
+        }, 20000);
+
+        let timer = 12;
+        setInterval(() => {
+            timer++;
+            document.getElementById('last-job-timer').innerText = timer;
+        }, 60000);
+
+        // Enhanced Estimator
+        const issueSel = document.getElementById('issue-select');
+        const urgencySel = document.getElementById('urgency-select');
+        const priceBox = document.getElementById('price-box');
+        const priceRes = document.getElementById('price-result');
+
+        function updateEstimate() {
+            const issue = issueSel.value;
+            if (!issue) {
+                priceBox.classList.add('hidden');
+                return;
+            }
+            const ranges = {
+                'Burst pipe': [110, 220],
+                'Blocked drain': [85, 160],
+                'Boiler breakdown': [110, 230],
+                'Leak under sink': [80, 145],
+                'Tap / valve replacement': [75, 135]
+            };
+            const mult = urgencySel.value === 'emergency' ? 1.2 : 1;
+            const [min, max] = ranges[issue];
+            priceRes.innerText = `£${Math.round(min * mult)} – £${Math.round(max * mult)}`;
+            priceBox.classList.remove('hidden');
+        }
+        issueSel.addEventListener('change', updateEstimate);
+        urgencySel.addEventListener('change', updateEstimate);
+
+        document.getElementById('lock-estimate-btn').addEventListener('click', () => {
+            const callbackInput = document.getElementById('callback-issue');
+            callbackInput.value = `${issueSel.value} (${priceRes.innerText})`;
+            document.getElementById('contact').scrollIntoView({ behavior: 'smooth' });
+        });
+
+        // Service card quick book
+        document.querySelectorAll('.book-service-link').forEach(link => {
+            link.addEventListener('click', () => {
+                document.getElementById('callback-issue').value = link.dataset.service;
+            });
+        });
+
+        // Postcode check + quick pills
+        function checkPostcode() {
+            const code = document.getElementById('postcode').value.trim().toUpperCase();
+            const valid = ['M1', 'M2', 'M3', 'M4', 'M14', 'M15', 'M16', 'M20', 'M21', 'M32', 'M33', 'M50'];
+            const res = document.getElementById('coverage-result');
+            if (code && valid.some(prefix => code.startsWith(prefix))) {
+                res.innerText = "✓ Yes, we cover " + code + " — average arrival under 60 minutes.";
+                res.className = "text-emerald-400 mt-4 font-bold text-sm";
+            } else {
+                res.innerText = "Outside standard zone — call 07700 900123 for availability.";
+                res.className = "text-amber-400 mt-4 font-bold text-sm";
+            }
+        }
+        document.getElementById('check-btn').addEventListener('click', checkPostcode);
+        document.querySelectorAll('.zip-pill').forEach(pill => {
+            pill.addEventListener('click', () => {
+                document.getElementById('postcode').value = pill.dataset.zip;
+                checkPostcode();
+            });
+        });
+
+        // Reviews carousel with auto-rotate + dots
+        const reviews = [
+            { text: '"Came out at 2am for a burst pipe under our kitchen sink and had it sorted in under an hour. Worth every penny."', author: '— Sarah K., Didsbury' },
+            { text: '"Transparent fixed quote over the phone and arrived in 40 minutes to fix our boiler pressure before work."', author: '— David M., Salford Quays' },
+            { text: '"Fitted our new family bathroom on schedule and left everything spotless. Highly recommended."', author: '— Claire & Tom H., Chorlton' }
+        ];
+        let revIdx = 0;
+        let revPaused = false;
+        function renderReview() {
+            document.getElementById('review-text').innerText = reviews[revIdx].text;
+            document.getElementById('review-author').innerText = reviews[revIdx].author;
+            document.querySelectorAll('[data-dot]').forEach((dot, i) => {
+                dot.classList.toggle('bg-[#ff7a1a]', i === revIdx);
+                dot.classList.toggle('bg-white/20', i !== revIdx);
+            });
+        }
+        document.getElementById('prev-review').addEventListener('click', () => {
+            revIdx = (revIdx - 1 + reviews.length) % reviews.length;
+            renderReview();
+        });
+        document.getElementById('next-review').addEventListener('click', () => {
+            revIdx = (revIdx + 1) % reviews.length;
+            renderReview();
+        });
+        document.querySelectorAll('[data-dot]').forEach(dot => {
+            dot.addEventListener('click', () => {
+                revIdx = Number(dot.dataset.dot);
+                renderReview();
+            });
+        });
+        const revCard = document.getElementById('review-card');
+        revCard.addEventListener('mouseenter', () => revPaused = true);
+        revCard.addEventListener('mouseleave', () => revPaused = false);
+        setInterval(() => {
+            if (!revPaused) {
+                revIdx = (revIdx + 1) % reviews.length;
+                renderReview();
+            }
+        }, 6500);
+
+        // FAQ accordion
+        document.querySelectorAll('.faq-btn').forEach(btn => {
+            btn.addEventListener('click', () => {
+                const ans = btn.nextElementSibling;
+                const open = !ans.classList.contains('hidden');
+                ans.classList.toggle('hidden', open);
+                btn.querySelector('span:last-child').innerText = open ? '+' : '−';
+            });
+        });
+
+        // Contact Form
+        document.getElementById('contact-form').addEventListener('submit', (e) => {
+            e.preventDefault();
+            const box = document.getElementById('callback-result');
+            box.innerText = 'Reference RF-' + Math.floor(Math.random() * 9000 + 1000) + ': An engineer will call you within 15 minutes.';
+            box.classList.remove('hidden');
+            e.target.reset();
+        });
+
+        // Scroll Reveal
+        const observer = new IntersectionObserver((entries) => {
+            entries.forEach(entry => {
+                if (entry.isIntersecting) {
+                    entry.target.classList.add('visible');
+                    observer.unobserve(entry.target);
+                }
+            });
+        }, { threshold: 0.1 });
+        document.querySelectorAll('.reveal-item').forEach(el => observer.observe(el));
+    </script>
+</body>
+</html>
